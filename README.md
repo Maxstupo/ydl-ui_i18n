@@ -1,12 +1,12 @@
 ## YDL-UI i18n
-This repository contains [YDL-UI's](https://github.com/Maxstupo/ydl-ui) locale files. Synced from the Transifex [YDL-UI project](https://www.transifex.com/ydl-apps/ydl-ui).
+This repository contains [YDL-UI's](https://github.com/Maxstupo/ydl-ui_i18n/tree/master/locales) locale files. Synced from the Transifex [YDL-UI project](https://explore.transifex.com/ydl-apps/ydl-ui/).
 <br><br>
 YDL-UI supports multiple languages, the current user-interface language can be changed in `Settings > General`.
 
 ## Translating / Contributing
 Wanting to contribute by translating YDL-UI to your language, or fix a typo?
 <br><br>
-Visit the [YDL-UI project](https://www.transifex.com/ydl-apps/ydl-ui) on Transifex.
+Visit the [YDL-UI project](https://explore.transifex.com/ydl-apps/ydl-ui/) on Transifex.
 <br><br>
 An ``about.txt`` file can be included, this file will be in each release of YDL-UI.
 
